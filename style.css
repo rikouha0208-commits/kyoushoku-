@@ -1,0 +1,521 @@
+/* 全局样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background-color: #f8f8f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* 头部样式 */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 20px 0;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  color: #333;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #555;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+img {
+  width: 200px;   /* 图片宽度 */
+  height: auto;   /* 自动保持比例 */
+  border-radius: 8px; /* 可选：圆角 */
+}
+
+
+/* 筛选区域样式 */
+#filter-section {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.filter-group {
+  margin-bottom: 20px;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #555;
+}
+
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.filter-item {
+  flex: 1;
+  min-width: 200px;
+}
+
+select, input[type="range"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: #fff;
+}
+
+.taste-checkboxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.taste-checkboxes label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.taste-checkboxes input[type="checkbox"] {
+  margin-right: 5px;
+}
+
+/* 按钮样式 */
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.primary-button {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.primary-button:hover {
+  background-color: #45a049;
+}
+
+.secondary-button {
+  background-color: #2196F3;
+  color: white;
+}
+
+.secondary-button:hover {
+  background-color: #0b7dda;
+}
+
+/* 标签页样式 */
+.tabs {
+  display: flex;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 20px;
+}
+
+.tab-button {
+  padding: 10px 20px;
+  background-color: #f1f1f1;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tab-button:hover {
+  background-color: #ddd;
+}
+
+.tab-button.active-tab {
+  background-color: #fff;
+  border-bottom: 3px solid #4CAF50;
+}
+
+.tab-content {
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.hidden {
+  display: none;
+}
+
+/* 餐厅网格样式 */
+#restaurant-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.restaurant-card {
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.restaurant-card:hover {
+  transform: translateY(-5px);
+}
+
+.restaurant-card.selected {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.restaurant-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.restaurant-rating {
+  background-color: #4CAF50;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.restaurant-info {
+  padding: 15px;
+}
+
+.restaurant-name {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.restaurant-type, .restaurant-category {
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.restaurant-details {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.restaurant-details span {
+  display: flex;
+  align-items: center;
+}
+
+.restaurant-details i {
+  margin-right: 5px;
+}
+
+.restaurant-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 15px;
+}
+
+.tag {
+  background-color: #f1f1f1;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  color: #555;
+}
+
+.restaurant-actions {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 15px;
+  border-top: 1px solid #eee;
+}
+
+.details-button {
+  background-color: #2196F3;
+  color: white;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+}
+
+.details-button:hover {
+  background-color: #0b7dda;
+}
+
+.favorite-button, .blacklist-button {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #777;
+}
+
+.favorite-button:hover {
+  color: #f44336;
+}
+
+.favorite-button.favorited {
+  color: #f44336;
+}
+
+.blacklist-button:hover {
+  color: #f44336;
+}
+
+/* 列表样式 */
+.list-item {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+
+
+.list-info {
+  flex: 1;
+}
+
+.list-name {
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+
+.list-type {
+  color: #777;
+  font-size: 0.9rem;
+}
+
+.list-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.list-details-button, .list-remove-button {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #777;
+}
+
+.list-details-button:hover {
+  color: #2196F3;
+}
+
+.list-remove-button:hover {
+  color: #f44336;
+}
+
+.empty-list {
+  text-align: center;
+  padding: 30px;
+  color: #777;
+}
+
+/* 模态框样式 */
+.modal {
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background-color: #fff;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 800px;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+}
+
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #777;
+}
+
+.modal-header {
+  display: flex;
+  padding: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.modal-name-rating {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.modal-header-info {
+  flex: 1;
+}
+
+.modal-name {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.modal-rating {
+  display: inline-block;
+  background-color: #4CAF50;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.modal-type {
+  color: #777;
+  font-size: 1.1rem;
+}
+
+.modal-body {
+  padding: 20px;
+}
+
+.modal-description {
+  margin-bottom: 20px;
+  line-height: 1.8;
+}
+
+.modal-details {
+  margin-bottom: 20px;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.detail-item i {
+  width: 20px;
+  color: #2196F3;
+  margin-right: 10px;
+}
+
+.modal-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.tag-title {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  padding: 20px;
+  border-top: 1px solid #eee;
+}
+
+.modal-favorite-button, .modal-blacklist-button {
+  padding: 10px 20px;
+  font-size: 1rem;
+}
+
+.modal-favorite-button {
+  background-color: #f1f1f1;
+  color: #333;
+}
+
+.modal-favorite-button.favorited {
+  background-color: #f44336;
+  color: white;
+}
+
+.modal-blacklist-button {
+  background-color: #f1f1f1;
+  color: #333;
+}
+
+.modal-blacklist-button:hover {
+  background-color: #ddd;
+}
+
+/* 无结果提示 */
+.no-results {
+  text-align: center;
+  padding: 50px;
+  color: #777;
+  font-size: 1.2rem;
+}
+
+/* 响应式样式 */
+@media (max-width: 768px) {
+  .filter-row {
+    flex-direction: column;
+  }
+  
+  .modal-header {
+    flex-direction: column;
+  }
+  
+  .modal-image {
+    width: 100%;
+    height: auto;
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+  
+  .modal-footer {
+    flex-direction: column;
+  }
+  
+  .modal-footer button {
+    width: 100%;
+  }
+}
